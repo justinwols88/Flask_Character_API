@@ -1,0 +1,51 @@
+{
+	"info": {
+		"_postman_id": "5012fcde-45e9-472a-9ee4-200326954ccd",
+		"name": "workshop",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49025644",
+		"_collection_link": "https://justin-wold88-9318851.postman.co/workspace/flask-chr-api~0f26884f-86bb-47e6-a5c0-6ea9e3a1af59/collection/49025644-5012fcde-45e9-472a-9ee4-200326954ccd?action=share&source=collection_link&creator=49025644"
+	},
+	"item": [
+		{
+			"name": "char",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "hero",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "villian",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "villaintaunt",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "heroattack",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
